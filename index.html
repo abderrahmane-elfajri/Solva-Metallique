@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Solva Metallique - Construction metallique et soudage professionnel a Casablanca, Maroc. Solutions metalliques fiables et durables.">
+    <meta name="keywords" content="construction metallique Casablanca, soudage industriel Maroc, charpente metallique, fabrication metallique sur mesure">
+    <meta name="author" content="Solva Metallique">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Solva Metallique - Construction Metallique & Soudage Professionnel">
+    <meta property="og:description" content="Solutions metalliques fiables et durables pour particuliers, professionnels et industriels a Casablanca, Maroc.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://solvametallique.ma">
+    <meta property="og:image" content="images/logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://solvametallique.ma">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Solva Metallique | Construction Metallique & Soudage Professionnel - Casablanca</title>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Solva Metallique",
+        "image": "images/logo.png",
+        "description": "Construction metallique et soudage professionnel a Casablanca, Maroc.",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Casablanca",
+            "addressCountry": "MA"
+        },
+        "telephone": "+212665965590",
+        "url": "https://solvametallique.ma",
+        "priceRange": "$$$",
+        "openingHours": "Mo-Fr 08:00-18:00"
+    }
+    </script>
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader" id="pageLoader">
+        <img src="images/logo.png" alt="Solva Metallique" class="loader-logo">
+        <div class="loader-text">CHARGEMENT</div>
+        <div class="loader-bar-container">
+            <div class="loader-bar-fill"></div>
+        </div>
+        <div class="loader-percentage">0%</div>
+    </div>
+
+    <!-- Noise Overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Particles Canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Mobile Overlay -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="#top" class="nav-logo">
+            <img src="images/logo.png" alt="Solva Metallique Logo">
+            <div class="nav-logo-text">
+                SOLVA<br><span>METALLIQUE</span>
+            </div>
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#top">Accueil</a></li>
+            <li><a href="#about">A Propos</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#contact" class="nav-cta">Demander un Devis</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="hero" id="top">
+        <div class="hero-glow hero-glow-one"></div>
+        <div class="hero-glow hero-glow-two"></div>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-eyebrow"><i class="fas fa-shield-alt"></i> Expertise metallique depuis 15 ans</span>
+                <h1>Nous donnons forme<br>a vos projets <span>metalliques.</span></h1>
+                <p>Construction metallique, soudage industriel et fabrication sur mesure a Casablanca et partout au Maroc.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Demander un devis <i class="fas fa-arrow-right btn-icon"></i></a>
+                    <a href="#projects" class="btn btn-secondary">Voir nos realisations</a>
+                </div>
+                <div class="hero-trust">
+                    <div><strong>500+</strong><span>Projets livres</span></div>
+                    <div><strong>15+</strong><span>Annees d'experience</span></div>
+                    <div><strong>24h</strong><span>Pour votre devis</span></div>
+                </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+                <div class="hero-panel">
+                    <div class="hero-panel-top"><span>01 — SOLVA METALLIQUE</span><span>CASABLANCA</span></div>
+                    <div class="hero-mark"><img src="images/logo.png" alt=""></div>
+                    <div class="hero-panel-bottom">
+                        <span>PRECISION</span><span>DURABILITE</span><span>SECURITE</span>
+                    </div>
+                </div>
+                <div class="hero-badge"><i class="fas fa-check"></i><span>Qualite<br><strong>Garantie</strong></span></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Marquee Section -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-item">Construction Metallique<span class="separator"></span></div>
+            <div class="marquee-item">Soudage Industriel<span class="separator"></span></div>
+            <div class="marquee-item">Charpente Metallique<span class="separator"></span></div>
+            <div class="marquee-item">Fabrication Sur Mesure<span class="separator"></span></div>
+            <div class="marquee-item">Structure Acier<span class="separator"></span></div>
+            <div class="marquee-item">Portails & Clotures<span class="separator"></span></div>
+            <div class="marquee-item">Escaliers Metalliques<span class="separator"></span></div>
+            <div class="marquee-item">Reparations Industrielles<span class="separator"></span></div>
+            <div class="marquee-item">Construction Metallique<span class="separator"></span></div>
+            <div class="marquee-item">Soudage Industriel<span class="separator"></span></div>
+            <div class="marquee-item">Charpente Metallique<span class="separator"></span></div>
+            <div class="marquee-item">Fabrication Sur Mesure<span class="separator"></span></div>
+            <div class="marquee-item">Structure Acier<span class="separator"></span></div>
+            <div class="marquee-item">Portails & Clotures<span class="separator"></span></div>
+            <div class="marquee-item">Escaliers Metalliques<span class="separator"></span></div>
+            <div class="marquee-item">Reparations Industrielles<span class="separator"></span></div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual reveal-left">
+                    <div class="about-visual-frame">
+                        <div class="about-visual-img">
+                            <div class="grid-pattern"></div>
+                            <img src="images/logo.png" alt="Solva Metallique" class="logo-watermark">
+                        </div>
+                    </div>
+                    <div class="about-visual-badge">
+                        <div class="number">15</div>
+                        <div class="text">Annees d'Experience</div>
+                    </div>
+                </div>
+                <div class="about-content reveal-right">
+                    <span class="section-label">A Propos</span>
+                    <h3>Votre Partenaire Metallique de Confiance</h3>
+                    <p>
+                        Solva Metallique est une entreprise specialisee dans la construction metallique, 
+                        le soudage industriel et la fabrication sur mesure. Basee a Casablanca, nous servons 
+                        des clients partout au Maroc avec des solutions metalliques de haute qualite.
+                    </p>
+                    <p>
+                        Notre equipe d'experts allie savoir-faire artisanal et technologies modernes pour 
+                        livrer des projets qui depassent les attentes, dans les delais et avec un budget maitrise.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="about-feature-icon"><i class="fas fa-bolt"></i></div>
+                            <div class="about-feature-text">Reactivite & Flexibilite</div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon"><i class="fas fa-shield-alt"></i></div>
+                            <div class="about-feature-text">Qualite Garantie</div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon"><i class="fas fa-tools"></i></div>
+                            <div class="about-feature-text">Sur Mesure</div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="about-feature-text">Casablanca, Maroc</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card reveal reveal-delay-1">
+                    <div class="stat-number" data-count="500">0</div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-label">Projets Realises</div>
+                </div>
+                <div class="stat-card reveal reveal-delay-2">
+                    <div class="stat-number" data-count="15">0</div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-label">Annees d'Experience</div>
+                </div>
+                <div class="stat-card reveal reveal-delay-3">
+                    <div class="stat-number" data-count="200">0</div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-label">Clients Satisfaits</div>
+                </div>
+                <div class="stat-card reveal reveal-delay-4">
+                    <div class="stat-number" data-count="50">0</div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-label">Experts Qualifies</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Nos Services</span>
+                <h2 class="section-title">Solutions Metalliques Completes</h2>
+                <p class="section-desc">De la conception a la realisation, nous couvrons tous vos besoins en construction metallique.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal reveal-delay-1">
+                    <div class="service-icon"><i class="fas fa-building"></i></div>
+                    <h3>Construction Metallique</h3>
+                    <p>Charpentes metalliques, structures en acier et batiments industriels sur mesure pour tous types de projets.</p>
+                    <ul class="service-list">
+                        <li>Charpentes metalliques</li>
+                        <li>Structures en acier</li>
+                        <li>Batiments industriels</li>
+                        <li>Hangars et entrepots</li>
+                    </ul>
+                </div>
+                <div class="service-card reveal reveal-delay-2">
+                    <div class="service-icon"><i class="fas fa-fire"></i></div>
+                    <h3>Soudage Industriel</h3>
+                    <p>Soudage professionnel de haute precision pour l'assemblage et la reparation de structures metalliques.</p>
+                    <ul class="service-list">
+                        <li>Soudage TIG & MIG/MAG</li>
+                        <li>Assemblage metallique</li>
+                        <li>Reparations industrielles</li>
+                        <li>Controle qualite soudure</li>
+                    </ul>
+                </div>
+                <div class="service-card reveal reveal-delay-3">
+                    <div class="service-icon"><i class="fas fa-cogs"></i></div>
+                    <h3>Fabrication Sur Mesure</h3>
+                    <p>Creation d'elements metalliques personnalises selon vos specifications exactes et vos besoins uniques.</p>
+                    <ul class="service-list">
+                        <li>Portails et clotures</li>
+                        <li>Escaliers metalliques</li>
+                        <li>Garde-corps et balustrades</li>
+                        <li>Solutions personnalisees</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Pourquoi Nous</span>
+                <h2 class="section-title">Pourquoi Choisir Solva Metallique ?</h2>
+                <p class="section-desc">Nous nous engageons a fournir l'excellence a chaque etape de votre projet.</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card reveal reveal-delay-1">
+                    <div class="why-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="why-content">
+                        <h4>Expertise Reconnue</h4>
+                        <p>Plus de 15 ans d'experience dans la construction metallique au Maroc, avec une equipe de soudeurs et metalliers qualifies.</p>
+                    </div>
+                </div>
+                <div class="why-card reveal reveal-delay-2">
+                    <div class="why-icon"><i class="fas fa-bolt"></i></div>
+                    <div class="why-content">
+                        <h4>Reactivite Garantie</h4>
+                        <p>Devis rapide sous 24h et respect strict des delais de livraison pour tous vos projets, quelle que soit leur envergure.</p>
+                    </div>
+                </div>
+                <div class="why-card reveal reveal-delay-3">
+                    <div class="why-icon"><i class="fas fa-lock"></i></div>
+                    <div class="why-content">
+                        <h4>Qualite Certifiee</h4>
+                        <p>Materiaux premium et controle qualite rigoureux a chaque etape pour garantir la durabilite et la securite de nos ouvrages.</p>
+                    </div>
+                </div>
+                <div class="why-card reveal reveal-delay-4">
+                    <div class="why-icon"><i class="fas fa-hand-holding-usd"></i></div>
+                    <div class="why-content">
+                        <h4>Prix Competitifs</h4>
+                        <p>Tarifs transparents et competitifs sans compromis sur la qualite. Devis gratuit et detaille pour chaque projet.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section-padding" id="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Nos Realisations</span>
+                <h2 class="section-title">Projets Realises</h2>
+                <p class="section-desc">Decouvrez quelques-uns de nos projets les plus marquants.</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card reveal reveal-delay-1">
+                    <div class="project-card-img">
+                        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 21h18M5 21V7l8-4 8 4v14M9 21v-6h6v6"/>
+                        </svg>
+                    </div>
+                    <div class="project-card-overlay">
+                        <div class="project-card-category">Structure Metallique</div>
+                        <div class="project-card-title">Charpente Industrielle Casablanca</div>
+                    </div>
+                    <div class="project-card-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="project-card reveal reveal-delay-2">
+                    <div class="project-card-img">
+                        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <div class="project-card-overlay">
+                        <div class="project-card-category">Soudage Industriel</div>
+                        <div class="project-card-title">Assemblage Structure Acier</div>
+                    </div>
+                    <div class="project-card-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="project-card reveal reveal-delay-3">
+                    <div class="project-card-img">
+                        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <path d="M3 9h18M9 21V9"/>
+                        </svg>
+                    </div>
+                    <div class="project-card-overlay">
+                        <div class="project-card-category">Fabrication Sur Mesure</div>
+                        <div class="project-card-title">Portail Design Moderne</div>
+                    </div>
+                    <div class="project-card-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="project-card reveal reveal-delay-4">
+                    <div class="project-card-img">
+                        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 19.5A2.5 2.5 0 016.5 17H20M4 4.5A2.5 2.5 0 016.5 7H20M20 7v10M6.5 7v10"/>
+                        </svg>
+                    </div>
+                    <div class="project-card-overlay">
+                        <div class="project-card-category">Construction Metallique</div>
+                        <div class="project-card-title">Hangar Industriel 2000m2</div>
+                    </div>
+                    <div class="project-card-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="project-card reveal reveal-delay-5">
+                    <div class="project-card-img">
+                        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <div class="project-card-overlay">
+                        <div class="project-card-category">Fabrication Sur Mesure</div>
+                        <div class="project-card-title">Escalier Helicoidal Design</div>
+                    </div>
+                    <div class="project-card-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="project-card reveal reveal-delay-1">
+                    <div class="project-card-img">
+                        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 16v-4M12 8h.01"/>
+                        </svg>
+                    </div>
+                    <div class="project-card-overlay">
+                        <div class="project-card-category">Soudage Industriel</div>
+                        <div class="project-card-title">Reparation Structure Navale</div>
+                    </div>
+                    <div class="project-card-arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Temoignages</span>
+                <h2 class="section-title">Ce Que Disent Nos Clients</h2>
+                <p class="section-desc">La satisfaction de nos clients est notre plus grande reussite.</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card reveal">
+                    <p class="testimonial-text">
+                        "Solva Metallique a realise notre charpente industrielle dans les delais et avec une qualite exceptionnelle. 
+                        L'equipe est professionnelle, reactive et a l'ecoute. Je recommande vivement leurs services."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">AM</div>
+                        <div class="testimonial-info">
+                            <strong>Ahmed Moussaoui</strong>
+                            <span>Directeur, Industrie Maroc</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card testimonial-card-hidden">
+                    <p class="testimonial-text">
+                        "Un travail remarquable sur notre nouveau portail design. La fabrication sur mesure est parfaite, 
+                        les finitions sont impeccables. Solva Metallique a depasse nos attentes."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">SB</div>
+                        <div class="testimonial-info">
+                            <strong>Samira Benali</strong>
+                            <span>Architecte d'Interieur</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card testimonial-card-hidden">
+                    <p class="testimonial-text">
+                        "Nous avons fait appel a Solva Metallique pour la reparation de notre structure metallique. 
+                        Intervention rapide, travail soigne et prix tres competitif. Partenaire de confiance."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">KH</div>
+                        <div class="testimonial-info">
+                            <strong>Karim Hassani</strong>
+                            <span>Responsable Technique, Usine Agadir</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-dots">
+                    <button class="testimonial-dot active" aria-label="Temoignage 1"></button>
+                    <button class="testimonial-dot" aria-label="Temoignage 2"></button>
+                    <button class="testimonial-dot" aria-label="Temoignage 3"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="cta-banner-content reveal">
+            <h2>Prete a Demarrer Votre Projet ?</h2>
+            <p>Contactez-nous des aujourd'hui pour un devis gratuit et sans engagement.</p>
+            <a href="#contact" class="btn">
+                <span>Demander un Devis Gratuit</span>
+                <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Contact</span>
+                <h2 class="section-title">Parlons de Votre Projet</h2>
+                <p class="section-desc">Prenez contact avec nous pour discuter de vos besoins en construction metallique.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <h3>Contactez-Nous</h3>
+                    <p>Notre equipe est a votre disposition pour repondre a toutes vos questions et vous accompagner dans la realisation de votre projet.</p>
+
+                    <a href="tel:+212665965590" class="contact-item">
+                        <div class="contact-item-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="contact-item-text">
+                            <strong>Telephone</strong>
+                            <span>06 65 96 55 90</span>
+                        </div>
+                    </a>
+
+                    <a href="https://wa.me/212665965590" target="_blank" rel="noopener" class="contact-item">
+                        <div class="contact-item-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div class="contact-item-text">
+                            <strong>WhatsApp</strong>
+                            <span>+212 665 96 55 90</span>
+                        </div>
+                    </a>
+
+                    <a href="mailto:contact@solvametallique.ma" class="contact-item">
+                        <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-item-text">
+                            <strong>Email</strong>
+                            <span>contact@solvametallique.ma</span>
+                        </div>
+                    </a>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-item-text">
+                            <strong>Adresse</strong>
+                            <span>Casablanca, Maroc</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form reveal-right">
+                    <h3>Demander un Devis</h3>
+                    <p>Remplissez le formulaire ci-dessous et nous vous repondrons dans les plus brefs delais.</p>
+
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nom Complet *</label>
+                                <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Telephone *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="06 XX XX XX XX" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Type de Service</label>
+                                <select id="service" name="service">
+                                    <option value="">Selectionnez un service</option>
+                                    <option value="construction">Construction Metallique</option>
+                                    <option value="soudage">Soudage Industriel</option>
+                                    <option value="fabrication">Fabrication Sur Mesure</option>
+                                    <option value="autre">Autre</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" placeholder="Decrivez votre projet..." required></textarea>
+                        </div>
+                        <button type="submit" class="form-submit">Envoyer la Demande</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#top" class="footer-logo">
+                    <img src="images/logo.png" alt="Solva Metallique">
+                    <div class="footer-logo-text">SOLVA<br><span>METALLIQUE</span></div>
+                </a>
+                <p>Solutions metalliques fiables et durables pour particuliers, professionnels et industriels au Maroc. Votre partenaire de confiance depuis plus de 15 ans.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links-col">
+                <h4 class="footer-title">Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="#top">Accueil</a></li>
+                    <li><a href="#about">A Propos</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#projects">Projets</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h4 class="footer-title">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">Construction Metallique</a></li>
+                    <li><a href="#services">Soudage Industriel</a></li>
+                    <li><a href="#services">Fabrication Sur Mesure</a></li>
+                    <li><a href="#services">Reparations</a></li>
+                    <li><a href="#services">Conseil & Etude</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4 class="footer-title">Contact</h4>
+                <p><i class="fas fa-phone-alt"></i> 06 65 96 55 90</p>
+                <p><i class="fab fa-whatsapp"></i> +212 665 96 55 90</p>
+                <p><i class="fas fa-envelope"></i> contact@solvametallique.ma</p>
+                <p><i class="fas fa-map-marker-alt"></i> Casablanca, Maroc</p>
+                <p><i class="fas fa-clock"></i> Lun - Ven: 8h - 18h</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Solva Metallique. Tous droits reserves.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Politique de Confidentialite</a>
+                <a href="#">Mentions Legales</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/212665965590" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
